@@ -103,4 +103,18 @@ We want to make the optimized path the obvious path — so that choosing the baz
 
 ---
 
+## Where we are right now
+
+We're living through the fastest adoption of any technology in the history of software. In roughly two years, AI went from a demo people shared in group chats to a line item in nearly every company's budget — and almost nobody planned for what that line item would become. The first invoice is small, so nobody optimizes it. Then traffic grows, the product sprouts more AI features, the model gets called in more places, and one quarter the finance team forwards an email with a number circled in red. The thing that was supposed to be a multiplier has quietly become one of the largest, least understood costs in the business.
+
+That gap — between how fast companies *adopted* AI and how little anyone has gone back to *right-size* it — is the entire reason TechSergy exists, and it's why this is the moment. The first wave was about proving AI could work. The one we're in now is about making it sustainable: cheaper to run, owned instead of rented, and under your own control. We're a small, senior team that does only this — bringing the old engineering discipline of *the right tool, measured, built to last* to the one part of the AI boom that everyone, understandably, skipped.
+
+## A story we hear almost every week
+
+An engineering lead once told us about a feature his team had shipped early in the rush: a small model call that read an incoming support ticket and tagged it with one of twelve categories. A few words in, one label out. It worked on day one, so they moved on — exactly what they'd been asked to do. Eighteen months later that quiet little step was running millions of times a month, every single ticket routed through a frontier model at frontier prices. When he finally pulled the numbers, picking one label from a list of twelve was costing his company more than two engineers' salaries a year.
+
+He wasn't careless. He was fast, which was the whole job at the time. The model was a bazooka, the task was a mosquito, and the bill was the difference between the two — compounding silently, month after month, while everyone's attention was somewhere else. We replaced that step with a small model fine-tuned on his own tickets. It matched the old accuracy, ran in milliseconds on hardware he controlled, and cut that part of his bill by more than 90%. He kept every bit of the speed. He just stopped paying the bazooka tax for it. That's the work. That's the whole company.
+
+---
+
 *This document is the "why" beneath everything on the TechSergy site — the mission, the case studies, and the values. When in doubt about how to say something, come back here.*
